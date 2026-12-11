@@ -1,1 +1,1 @@
-Python project
+Python application that reads CSV files, processes data, calculates statistics, and generates visual reports.
